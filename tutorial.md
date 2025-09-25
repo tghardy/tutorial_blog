@@ -1,11 +1,6 @@
 ---
 render: html
-execute:
-  echo: true
-  eval: true
-  output: false
-  warning: false
-  message: false
+execute: false
 ---
 
 
